@@ -1,5 +1,5 @@
 
-<img width="100%" src="./assets/header.svg" alt="Animated Header"/>
+<img width="100%" src="./assets/header.svg?v=2" alt="Animated Header"/>
 
 <div align="center">
 
@@ -108,4 +108,4 @@
 
 <br/>
 
-<img width="100%" src="./assets/footer.svg" alt="Animated Footer"/>
+<img width="100%" src="./assets/footer.svg?v=2" alt="Animated Footer"/>
