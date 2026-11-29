@@ -80,7 +80,7 @@
 ## 🐍 Hành trình đóng góp
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/duy-301205/duy-301205/output/github-contribution-grid-snake-dark.svg?v=2" alt="GitHub Contribution Snake"/>
+  <img width="100%" src="https://raw.githubusercontent.com/duy-301205/duy-301205/output/snake-cyan.svg" alt="GitHub Contribution Snake"/>
 </p>
 
 ---
