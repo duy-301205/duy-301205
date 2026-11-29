@@ -77,14 +77,10 @@
 
 ---
 
-## 🐍 Đóng góp của mình
+## 🐍 Hành trình đóng góp
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/duy-301205/duy-301205/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/duy-301205/duy-301205/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub Snake Animation" src="https://raw.githubusercontent.com/duy-301205/duy-301205/output/github-contribution-grid-snake.svg"/>
-  </picture>
+  <img width="100%" src="https://raw.githubusercontent.com/duy-301205/duy-301205/output/github-contribution-grid-snake-dark.svg?v=2" alt="GitHub Contribution Snake"/>
 </p>
 
 ---
