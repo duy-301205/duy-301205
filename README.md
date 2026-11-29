@@ -89,15 +89,20 @@
 
 ---
 
-## 🌐 Liên hệ
+## 🌐 Kết nối với mình
 
 <p align="center">
-  <a href="mailto:hduy9863@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hduy9863%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/duy-301205">
-    <img src="https://img.shields.io/badge/GitHub-duy--301205-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <i>Let's connect and build something amazing together!</i>
+</p>
+
+<p align="center">
+  <a href="mailto:hduy9863@gmail.com"><img src="https://img.shields.io/badge/Gmail-161B22?style=flat-square&logo=gmail&logoColor=4FACFE" height="35" alt="Gmail"/></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/duy-301205"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=4FACFE" height="35" alt="GitHub"/></a>
+</p>
+
+<p align="center">
+  <code>hduy9863@gmail.com</code>
 </p>
 
 ---
