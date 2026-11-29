@@ -16,11 +16,11 @@
 <tr>
 <td width="58%" valign="top">
 
-- 🎓 Sinh viên ngành **Khoa học Máy tính và Thông tin** tại **HUS**
-- 💻 Định hướng phát triển theo mảng **Backend (Java / Spring Boot)**
-- 🔥 Tập trung học và xây dựng các dự án về **RESTful API, Database, System Design**
-- 📚 Hiện đang học: **System Design, RESTful API, Database**
-- 🎯 Mục tiêu: Trở thành **Backend Engineer chuyên nghiệp** trong tương lai
+🎓 Sinh viên ngành **Khoa học Máy tính và Thông tin** tại **HUS**
+💻 Định hướng phát triển theo mảng **Backend (Java / Spring Boot)**
+🔥 Tập trung học và xây dựng các dự án về **RESTful API, Database, System Design**
+📚 Hiện đang học: **System Design, RESTful API, Database**
+🎯 Mục tiêu: Trở thành **Backend Engineer chuyên nghiệp** trong tương lai
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -56,11 +56,11 @@
 
 ## 🌱 Hiện tại mình đang tập trung
 
-- 🔧 Xây dựng các dự án **Backend với Spring Boot**
-- 🧠 Cải thiện **tư duy thuật toán & cấu trúc dữ liệu**
-- ⚡ Tìm hiểu cách hoạt động của **hệ thống thực tế**
-- 🗄️ Nâng cao kiến thức về **Database & tối ưu API**
-- 🚀 Từng bước hoàn thiện kỹ năng để trở thành **Backend Engineer**
+🔧 Xây dựng các dự án **Backend với Spring Boot**
+🧠 Cải thiện **tư duy thuật toán & cấu trúc dữ liệu**
+⚡ Tìm hiểu cách hoạt động của **hệ thống thực tế**
+🗄️ Nâng cao kiến thức về **Database & tối ưu API**
+🚀 Từng bước hoàn thiện kỹ năng để trở thành **Backend Engineer**
 
 ---
 
