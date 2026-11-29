@@ -41,7 +41,7 @@
 
   <!-- Nền -->
   <rect width="1000" height="240"
-        rx="16" fill="#18181B"/>
+      rx="16" fill="transparent"/>
 
   <!-- Các đom đóm chuyển động -->
   <g clip-path="url(#frame)" filter="url(#glow)">
