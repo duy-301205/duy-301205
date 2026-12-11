@@ -61,13 +61,6 @@
 
 ## 🌱 Hiện tại mình đang tập trung
 
-- 🔧 Xây dựng các dự án **Backend với Spring Boot**
-- 🧠 Cải thiện **tư duy thuật toán & cấu trúc dữ liệu**
-- ⚡ Tìm hiểu cách hoạt động của **hệ thống thực tế**
-- 🗄️ Nâng cao kiến thức về **Database & tối ưu API**
-- 🚀 Từng bước hoàn thiện kỹ năng để trở thành **Backend Engineer**
-
----
 
 
 
