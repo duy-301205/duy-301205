@@ -71,11 +71,7 @@
 
 ## 📌 Dự án
 
-🚧 Các dự án của mình hiện đang được phát triển và hoàn thiện.
 
-✨ Mình sẽ sớm cập nhật những project nổi bật tại đây!
-
----
 
 ## 🐍 Hành trình đóng góp
 
