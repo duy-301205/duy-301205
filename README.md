@@ -59,8 +59,6 @@
 
 ---
 
-## 🌱 Hiện tại mình đang tập trung
-
 
 
 
